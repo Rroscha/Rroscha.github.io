@@ -97,6 +97,10 @@
   \renewcommand*{\pubcounter}{#2}%
   \printbibliography[env=cvbib, heading=none, resetnumbers=true, notkeyword=nocv, #3]}
 
+% Footer: "Last updated" on the left, page numbers (moderncv default) on the right.
+\AtBeginDocument{%
+  \fancyfoot[l]{\color{color2}\pagenumberfont\strut Last updated: \today}}
+
 % -----------------------------------------------------------------------------
 % Personal data
 % -----------------------------------------------------------------------------
