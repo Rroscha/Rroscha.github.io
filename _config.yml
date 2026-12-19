@@ -208,7 +208,7 @@ kramdown:
 include: ['_pages']
 exclude:
   - bin
-  - cv
+  - cv/  # trailing slash: a bare "cv" also prefix-matches _layouts/cv.html
   - Gemfile
   - Gemfile.lock
   - vendor
